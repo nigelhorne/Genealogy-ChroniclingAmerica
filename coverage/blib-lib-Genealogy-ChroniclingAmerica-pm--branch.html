@@ -20,58 +20,51 @@ https://pjcj.net
 <h1>Branch Coverage</h1>
 <table>
 <tr><td class="h" align="right">File:</td><td align="left">blib/lib/Genealogy/ChroniclingAmerica.pm</td></tr>
-<tr><td class="h" align="right">Coverage:</td><td align="left" class="c0">48.9%</td></tr>
+<tr><td class="h" align="right">Coverage:</td><td align="left" class="c0">66.2%</td></tr>
 </table>
 <div><br/></div>
 <table>
 <tr><th>line</th><th>%</th><th colspan="2">coverage</th><th>branch</th></tr>
-<tr><td class="h"><a id="L167">167</a></td><td class="c0">50</td><td class="c0">T</td><td class="c3">F</td><td class="s">unless defined $class</td></tr>
-<tr><td class="h"><a id="L172">172</a></td><td class="c0">50</td><td class="c0">T</td><td class="c3">F</td><td class="s">if (&amp;Scalar::Util::blessed($class))</td></tr>
-<tr><td class="h"><a id="L177">177</a></td><td class="c0">50</td><td class="c0">T</td><td class="c3">F</td><td class="s">unless ($params-&gt;{&#39;firstname&#39;})</td></tr>
-<tr><td class="h"><a id="L183">183</a></td><td class="c0">50</td><td class="c0">T</td><td class="c3">F</td><td class="s">unless ($params-&gt;{&#39;firstname&#39;} =~ /\D/)</td></tr>
-<tr><td class="h"><a id="L188">188</a></td><td class="c0">50</td><td class="c0">T</td><td class="c3">F</td><td class="s">unless (defined $params-&gt;{&#39;lastname&#39;})</td></tr>
-<tr><td class="h"><a id="L194">194</a></td><td class="c0">50</td><td class="c0">T</td><td class="c3">F</td><td class="s">unless ($params-&gt;{&#39;lastname&#39;} =~ /\D/)</td></tr>
-<tr><td class="h"><a id="L199">199</a></td><td class="c0">50</td><td class="c0">T</td><td class="c3">F</td><td class="s">unless ($params-&gt;{&#39;state&#39;})</td></tr>
-<tr><td class="h"><a id="L204">204</a></td><td class="c0">50</td><td class="c0">T</td><td class="c3">F</td><td class="s">if (length $params-&gt;{&#39;state&#39;} == 2)</td></tr>
-<tr><td class="h"><a id="L210">210</a></td><td class="c0">50</td><td class="c0">T</td><td class="c3">F</td><td class="s">if ($params-&gt;{&#39;state&#39;} =~ /\d/)</td></tr>
-<tr><td class="h"><a id="L218">218</a></td><td class="c0">50</td><td class="c0">T</td><td class="c3">F</td><td class="s">unless (defined $ua)</td></tr>
-<tr><td class="h"><a id="L220">220</a></td><td class="c0">0</td><td class="c0">T</td><td class="c0">F</td><td class="s">if (-r &#39;/etc/ssl/certs/ca-certificates.crt&#39;) { }</td></tr>
-<tr><td class="h"></td><td class="c0">0</td><td class="c0">T</td><td class="c0">F</td><td class="s">elsif (-r &#39;/opt/homebrew/etc/ca-certificates/cert.pem&#39;) { }</td></tr>
-<tr><td class="h"><a id="L262">262</a></td><td class="c0">50</td><td class="c0">T</td><td class="c3">F</td><td class="s">if ($query_parameters{&#39;location_state&#39;} eq &quot;District of columbia&quot;)</td></tr>
-<tr><td class="h"><a id="L266">266</a></td><td class="c0">50</td><td class="c0">T</td><td class="c3">F</td><td class="s">if ($params-&gt;{&#39;middlename&#39;}) { }</td></tr>
-<tr><td class="h"><a id="L277">277</a></td><td class="c0">50</td><td class="c0">T</td><td class="c3">F</td><td class="s">if ($params-&gt;{&#39;date_of_birth&#39;})</td></tr>
-<tr><td class="h"><a id="L280">280</a></td><td class="c0">50</td><td class="c0">T</td><td class="c3">F</td><td class="s">if ($params-&gt;{&#39;date_of_death&#39;})</td></tr>
-<tr><td class="h"><a id="L288">288</a></td><td class="c0">50</td><td class="c0">T</td><td class="c3">F</td><td class="s">if $query_parameters{&#39;start_date&#39;}</td></tr>
-<tr><td class="h"><a id="L289">289</a></td><td class="c0">50</td><td class="c0">T</td><td class="c3">F</td><td class="s">if $query_parameters{&#39;end_date&#39;}</td></tr>
-<tr><td class="h"><a id="L300">300</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">unless (scalar @{$items;})</td></tr>
-<tr><td class="h"><a id="L308">308</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">if (scalar @{$items;}) { }</td></tr>
-<tr><td class="h"><a id="L312">312</a></td><td class="c0">50</td><td class="c3">T</td><td class="c0">F</td><td class="s">unless ($item-&gt;{&#39;id&#39;} =~ /&amp;fo=json$/)</td></tr>
-<tr><td class="h"><a id="L362">362</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">if $self-&gt;{&#39;matches&#39;} == 0 or $self-&gt;{&#39;index&#39;} &gt;= $self-&gt;{&#39;matches&#39;}</td></tr>
-<tr><td class="h"><a id="L369">369</a></td><td class="c0">50</td><td class="c0">T</td><td class="c3">F</td><td class="s">if (my $cached = $self-&gt;{&#39;cache&#39;}-&gt;get($cache_key))</td></tr>
-<tr><td class="h"><a id="L376">376</a></td><td class="c0">50</td><td class="c3">T</td><td class="c0">F</td><td class="s">if ($elapsed &lt; $self-&gt;{&#39;min_interval&#39;})</td></tr>
-<tr><td class="h"><a id="L387">387</a></td><td class="c0">50</td><td class="c0">T</td><td class="c3">F</td><td class="s">if ($resp-&gt;is_error)</td></tr>
-<tr><td class="h"><a id="L388">388</a></td><td class="c0">0</td><td class="c0">T</td><td class="c0">F</td><td class="s">unless $resp-&gt;code == 404</td></tr>
-<tr><td class="h"><a id="L392">392</a></td><td class="c0">50</td><td class="c0">T</td><td class="c3">F</td><td class="s">unless ($resp-&gt;is_success)</td></tr>
-<tr><td class="h"><a id="L400">400</a></td><td class="c0">50</td><td class="c0">T</td><td class="c3">F</td><td class="s">if ($@)</td></tr>
-<tr><td class="h"><a id="L406">406</a></td><td class="c0">50</td><td class="c3">T</td><td class="c0">F</td><td class="s">unless (defined $full_text)</td></tr>
-<tr><td class="h"><a id="L410">410</a></td><td class="c0">50</td><td class="c0">T</td><td class="c3">F</td><td class="s">unless (defined $full_text)</td></tr>
-<tr><td class="h"><a id="L415">415</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">unless ($full_text =~ /\Q$self-&gt;{&#39;name&#39;}\E/ism)</td></tr>
-<tr><td class="h"><a id="L420">420</a></td><td class="c0">50</td><td class="c3">T</td><td class="c0">F</td><td class="s">if (ref $data-&gt;{&#39;resource&#39;} eq &quot;HASH&quot; and my $pdf = $data-&gt;{&#39;resource&#39;}{&#39;pdf&#39;})</td></tr>
-<tr><td class="h"><a id="L426">426</a></td><td class="c0">0</td><td class="c0">T</td><td class="c0">F</td><td class="s">if ($page-&gt;{&#39;mimetype&#39;} eq &quot;application/pdf&quot;)</td></tr>
-<tr><td class="h"><a id="L440">440</a></td><td class="c0">50</td><td class="c0">T</td><td class="c3">F</td><td class="s">unless $url</td></tr>
-<tr><td class="h"><a id="L444">444</a></td><td class="c0">50</td><td class="c3">T</td><td class="c0">F</td><td class="s">if ($elapsed &lt; $self-&gt;{&#39;min_interval&#39;})</td></tr>
-<tr><td class="h"><a id="L450">450</a></td><td class="c0">50</td><td class="c0">T</td><td class="c3">F</td><td class="s">unless $resp-&gt;is_success</td></tr>
-<tr><td class="h"><a id="L454">454</a></td><td class="c0">50</td><td class="c0">T</td><td class="c3">F</td><td class="s">if $@ or ref $json ne &quot;HASH&quot;</td></tr>
-<tr><td class="h"><a id="L457">457</a></td><td class="c0">50</td><td class="c3">T</td><td class="c0">F</td><td class="s">ref $_ eq &#39;HASH&#39; ? :</td></tr>
-<tr><td class="h"><a id="L476">476</a></td><td class="c0">50</td><td class="c0">T</td><td class="c3">F</td><td class="s">if (index($url, $string) != -1)</td></tr>
-<tr><td class="h"><a id="L501">501</a></td><td class="c0">50</td><td class="c3">T</td><td class="c0">F</td><td class="s">if ($response-&gt;is_success and $response-&gt;header(&quot;Content-Type&quot;) and $response-&gt;header(&quot;Content-Type&quot;) =~ /json/)</td></tr>
-<tr><td class="h"><a id="L512">512</a></td><td class="c0">0</td><td class="c0">T</td><td class="c0">F</td><td class="s">if ($format =~ /collection/i or $format =~ /web page/i)</td></tr>
-<tr><td class="h"><a id="L519">519</a></td><td class="c0">50</td><td class="c0">T</td><td class="c3">F</td><td class="s">if ($conditional ne &quot;True&quot;)</td></tr>
-<tr><td class="h"><a id="L523">523</a></td><td class="c0">50</td><td class="c3">T</td><td class="c0">F</td><td class="s">unless ($filter_out)</td></tr>
-<tr><td class="h"><a id="L525">525</a></td><td class="c0">50</td><td class="c3">T</td><td class="c0">F</td><td class="s">if (my $item = $result-&gt;{&#39;id&#39;})</td></tr>
-<tr><td class="h"><a id="L527">527</a></td><td class="c0">50</td><td class="c3">T</td><td class="c0">F</td><td class="s">if ($item =~ m[^http://www\.loc\.gov/resource])</td></tr>
-<tr><td class="h"><a id="L532">532</a></td><td class="c0">50</td><td class="c0">T</td><td class="c3">F</td><td class="s">if ($item =~ m[^http://www\.loc\.gov/item])</td></tr>
-<tr><td class="h"><a id="L541">541</a></td><td class="c0">50</td><td class="c0">T</td><td class="c3">F</td><td class="s">if ($depth &lt;= 10 and defined(my $next_url = $data-&gt;{&#39;pagination&#39;}{&#39;next&#39;}))</td></tr>
+<tr><td class="h"><a id="L280">280</a></td><td class="c0">50</td><td class="c0">T</td><td class="c3">F</td><td class="s">unless defined $class</td></tr>
+<tr><td class="h"><a id="L285">285</a></td><td class="c0">50</td><td class="c0">T</td><td class="c3">F</td><td class="s">if (&amp;Scalar::Util::blessed($class))</td></tr>
+<tr><td class="h"><a id="L290">290</a></td><td class="c0">50</td><td class="c0">T</td><td class="c3">F</td><td class="s">unless ($params-&gt;{&#39;firstname&#39;})</td></tr>
+<tr><td class="h"><a id="L296">296</a></td><td class="c0">50</td><td class="c0">T</td><td class="c3">F</td><td class="s">unless ($params-&gt;{&#39;firstname&#39;} =~ /\D/)</td></tr>
+<tr><td class="h"><a id="L301">301</a></td><td class="c0">50</td><td class="c0">T</td><td class="c3">F</td><td class="s">unless (defined $params-&gt;{&#39;lastname&#39;})</td></tr>
+<tr><td class="h"><a id="L307">307</a></td><td class="c0">50</td><td class="c0">T</td><td class="c3">F</td><td class="s">unless ($params-&gt;{&#39;lastname&#39;} =~ /\D/)</td></tr>
+<tr><td class="h"><a id="L312">312</a></td><td class="c0">50</td><td class="c0">T</td><td class="c3">F</td><td class="s">unless ($params-&gt;{&#39;state&#39;})</td></tr>
+<tr><td class="h"><a id="L317">317</a></td><td class="c0">50</td><td class="c0">T</td><td class="c3">F</td><td class="s">if (length $params-&gt;{&#39;state&#39;} == 2)</td></tr>
+<tr><td class="h"><a id="L323">323</a></td><td class="c0">50</td><td class="c0">T</td><td class="c3">F</td><td class="s">if ($params-&gt;{&#39;state&#39;} =~ /\d/)</td></tr>
+<tr><td class="h"><a id="L331">331</a></td><td class="c0">50</td><td class="c0">T</td><td class="c3">F</td><td class="s">unless (defined $ua)</td></tr>
+<tr><td class="h"><a id="L334">334</a></td><td class="c0">0</td><td class="c0">T</td><td class="c0">F</td><td class="s">$ca_file ? :</td></tr>
+<tr><td class="h"><a id="L368">368</a></td><td class="c0">50</td><td class="c0">T</td><td class="c3">F</td><td class="s">if ($query_parameters{&#39;location_state&#39;} eq &quot;District of columbia&quot;)</td></tr>
+<tr><td class="h"><a id="L375">375</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">if $start</td></tr>
+<tr><td class="h"><a id="L376">376</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">if $end</td></tr>
+<tr><td class="h"><a id="L386">386</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">unless (@{$items;})</td></tr>
+<tr><td class="h"><a id="L392">392</a></td><td class="c0">50</td><td class="c3">T</td><td class="c0">F</td><td class="s">unless ($item-&gt;{&#39;id&#39;} =~ /[?&amp;]fo=json$/)</td></tr>
+<tr><td class="h"><a id="L393">393</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">$item-&gt;{&#39;id&#39;} =~ /\?/ ? :</td></tr>
+<tr><td class="h"><a id="L495">495</a></td><td class="c0">50</td><td class="c0">T</td><td class="c3">F</td><td class="s">if (my $cached = $self-&gt;{&#39;cache&#39;}-&gt;get($cache_key))</td></tr>
+<tr><td class="h"><a id="L502">502</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">if ($resp-&gt;is_error)</td></tr>
+<tr><td class="h"><a id="L503">503</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">if $resp-&gt;code == 404</td></tr>
+<tr><td class="h"><a id="L508">508</a></td><td class="c0">50</td><td class="c0">T</td><td class="c3">F</td><td class="s">unless ($resp-&gt;is_success)</td></tr>
+<tr><td class="h"><a id="L516">516</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">if ($@)</td></tr>
+<tr><td class="h"><a id="L520">520</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">if ref $data ne &quot;HASH&quot;</td></tr>
+<tr><td class="h"><a id="L523">523</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">unless (defined $full_text)</td></tr>
+<tr><td class="h"><a id="L527">527</a></td><td class="c0">50</td><td class="c0">T</td><td class="c3">F</td><td class="s">unless defined $full_text</td></tr>
+<tr><td class="h"><a id="L531">531</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">unless $full_text =~ /\Q$self-&gt;{&#39;name&#39;}\E/i</td></tr>
+<tr><td class="h"><a id="L533">533</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">if (my $pdf = _pdf_url($data))</td></tr>
+<tr><td class="h"><a id="L550">550</a></td><td class="c0">50</td><td class="c3">T</td><td class="c0">F</td><td class="s">if (ref $data-&gt;{&#39;resource&#39;} eq &quot;HASH&quot; and $data-&gt;{&#39;resource&#39;}{&#39;pdf&#39;})</td></tr>
+<tr><td class="h"><a id="L555">555</a></td><td class="c0">0</td><td class="c0">T</td><td class="c0">F</td><td class="s">if ref $_ eq &quot;HASH&quot;</td></tr>
+<tr><td class="h"></td><td class="c0">50</td><td class="c3">T</td><td class="c0">F</td><td class="s">unless $data-&gt;{&#39;page&#39;}</td></tr>
+<tr><td class="h"><a id="L556">556</a></td><td class="c0">50</td><td class="c0">T</td><td class="c3">F</td><td class="s">$page ? :</td></tr>
+<tr><td class="h"><a id="L568">568</a></td><td class="c0">50</td><td class="c0">T</td><td class="c3">F</td><td class="s">unless $url</td></tr>
+<tr><td class="h"><a id="L571">571</a></td><td class="c0">50</td><td class="c0">T</td><td class="c3">F</td><td class="s">unless $resp-&gt;is_success</td></tr>
+<tr><td class="h"><a id="L575">575</a></td><td class="c0">50</td><td class="c0">T</td><td class="c3">F</td><td class="s">if $@ or ref $json ne &quot;HASH&quot;</td></tr>
+<tr><td class="h"><a id="L578">578</a></td><td class="c0">50</td><td class="c3">T</td><td class="c0">F</td><td class="s">ref $_ eq &#39;HASH&#39; ? :</td></tr>
+<tr><td class="h"><a id="L590">590</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">if $wait &gt; 0</td></tr>
+<tr><td class="h"><a id="L621">621</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">if ($response-&gt;is_success and ($response-&gt;header(&quot;Content-Type&quot;) // &quot;&quot;) =~ /json/)</td></tr>
+<tr><td class="h"><a id="L625">625</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">if (ref $data ne &quot;HASH&quot;)</td></tr>
+<tr><td class="h"><a id="L626">626</a></td><td class="c3">100</td><td class="c3">T</td><td class="c3">F</td><td class="s">$response-&gt;is_success ? :</td></tr>
+<tr><td class="h"><a id="L630">630</a></td><td class="c0">50</td><td class="c0">T</td><td class="c3">F</td><td class="s">unless $data-&gt;{&#39;results&#39;}</td></tr>
 </table>
 </body>
 </html>
