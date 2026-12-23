@@ -87,7 +87,8 @@ WriteMakefile(
 	'LWP::UserAgent' => 0,
 	'Object::Configure' => 0,
 	'Params::Get' => 0.13,
-	'Return::Set' => 0,
+	'Readonly' => 0,
+	'Return::Set' => '0.02',
 	'Scalar::Util' => 0,
 	'Time::HiRes' => 0,
 	'URI' => 0
