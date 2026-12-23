@@ -561,6 +561,10 @@ it should search again without the middle name.
 
 =over 4
 
+=item * L<Configure an Object at Runtime|Object::Configure>
+
+=item * L<Test Dashboard|https://nigelhorne.github.io/Genalogy-ChroniclingAmerica/coverage/>
+
 =item * L<https://github.com/nigelhorne/gedcom>
 
 =item * L<https://chroniclingamerica.loc.gov>
