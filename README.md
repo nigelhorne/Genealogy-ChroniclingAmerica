@@ -158,7 +158,7 @@ it should search again without the middle name.
 ## See Also
 
 - [Configure an Object at Runtime](https://metacpan.org/pod/Object%3A%3AConfigure)
-- [Test Dashboard](https://nigelhorne.github.io/Genalogy-ChroniclingAmerica/coverage/)
+- [Test Dashboard](https://nigelhorne.github.io/Genealogy-ChroniclingAmerica/coverage/)
 - [https://github.com/nigelhorne/gedcom](https://github.com/nigelhorne/gedcom)
 - [https://chroniclingamerica.loc.gov](https://chroniclingamerica.loc.gov)
 - [https://github.com/LibraryOfCongress/data-exploration](https://github.com/LibraryOfCongress/data-exploration)

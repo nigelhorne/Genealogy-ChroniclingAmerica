@@ -73,7 +73,7 @@ WriteMakefile(
 	'LWP::UserAgent' => 0,
 	'parent' => 0,
 	'Test::DescribeMe' => 0,
-	'Test::Mockingbird' => 0,
+	'Test::Mockingbird' => '0.03',	# 0.03 added the mock 'Pkg::method' shorthand
 	'Test::Most' => 0,
 	'Test::Needs' => 0,
 	'Test::RequiresInternet' => 0,

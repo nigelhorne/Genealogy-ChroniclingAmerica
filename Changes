@@ -4,6 +4,8 @@ Revision history for Genealogy-ChroniclingAmerica
 	[ Bug fixes ]
 	- Return after croaking about a missing firstname in new(), to avoid
 		"uninitialized value" warnings when croak is mocked, e.g. by Test::Carp
+	- Require Test::Mockingbird 0.03, t/mocked.t does not compile with older versions
+	  Fixes https://www.cpantesters.org/cpan/report/7d5646ba-df1c-11f1-a5bd-b75b36698058
 
 0.08	Thu Nov 12 20:33:11 EST 2026
 	[ Bug fixes ]

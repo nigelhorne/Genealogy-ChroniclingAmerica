@@ -22,7 +22,7 @@ on 'test' => sub {
 	requires 'HTTP::Response';
 	requires 'parent';
 	requires 'Test::DescribeMe';
-	requires 'Test::Mockingbird';
+	requires 'Test::Mockingbird', '0.03';
 	requires 'Test::Most';
 	requires 'Test::Needs';
 	requires 'Test::RequiresInternet';

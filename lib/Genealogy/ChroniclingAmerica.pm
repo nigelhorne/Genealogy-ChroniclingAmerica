@@ -563,7 +563,7 @@ it should search again without the middle name.
 
 =item * L<Configure an Object at Runtime|Object::Configure>
 
-=item * L<Test Dashboard|https://nigelhorne.github.io/Genalogy-ChroniclingAmerica/coverage/>
+=item * L<Test Dashboard|https://nigelhorne.github.io/Genealogy-ChroniclingAmerica/coverage/>
 
 =item * L<https://github.com/nigelhorne/gedcom>
 
