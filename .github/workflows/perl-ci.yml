@@ -35,9 +35,11 @@ jobs:
           - "5.38"
           - "5.40"
           - "5.42"
-        exclude:
-          - os: windows-latest
-            perl: "5.40"
+        include:
+          # The oldest Perl the module is tested on.  Added by hand: ghgen
+          # generate does not write it, so re-add it after regenerating.
+          - os: ubuntu-latest
+            perl: "5.26"
     name: Perl ${{ matrix.perl }} on ${{ matrix.os }}
     env:
       AUTOMATED_TESTING: 1
@@ -48,9 +50,13 @@ jobs:
 
       - name: Setup Perl
         id: setup-perl
-        uses: shogo82148/actions-setup-perl@v1.44.5
+        uses: shogo82148/actions-setup-perl@v1.44.6
         with:
           perl-version: ${{ matrix.perl }}
+          # The default Windows 5.40 build cannot load XS modules ("loadable library
+          # and perl binaries are mismatched"), so use Strawberry Perl there.
+          # https://github.com/shogo82148/actions-setup-perl/issues/2310
+          distribution: ${{ (runner.os == 'Windows' && matrix.perl == '5.40') && 'strawberry' || 'default' }}
 
       - name: Get exact Perl binary version for cache key
         id: perl-version
@@ -193,3 +199,33 @@ jobs:
       - name: Show cpanm build log on failure (non-Windows)
         if: runner.os != 'Windows' && failure()
         run: tail -100 "$HOME/.cpanm/work/*/build.log"
+
+  # Added by hand: ghgen generate does not write it, so re-add it after
+  # regenerating.  The sticky-bit probe and the effective-uid tests
+  # (t/transition.t) run only as real root, and "unshare -r" maps one uid only,
+  # so they are never exercised without this job.
+  root:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    name: Tests as root (Perl 5.42)
+    env:
+      AUTOMATED_TESTING: 1
+      NO_NETWORK_TESTING: 1
+      NONINTERACTIVE_TESTING: 1
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Setup Perl
+        uses: shogo82148/actions-setup-perl@v1.44.6
+        with:
+          perl-version: "5.42"
+
+      - name: Install dependencies
+        run: cpanm --notest --installdeps .
+
+      - name: Run tests as root
+        # sudo drops PATH and PERL5LIB unless they are passed through, and the
+        # Perl from setup-perl lives under the runner's tool cache.
+        run: |
+          sudo --preserve-env=PATH,PERL5LIB,AUTOMATED_TESTING,NO_NETWORK_TESTING,NONINTERACTIVE_TESTING \
+            sh -c 'test "$(id -u)" = 0 && prove -lr t/'
