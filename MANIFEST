@@ -11,6 +11,7 @@ README.md
 t/00-load.t
 t/10-new.t
 t/30-basics.t
+t/all-fuzz.t
 t/carp.t
 t/chronicling.t
 t/comment-spelling.t

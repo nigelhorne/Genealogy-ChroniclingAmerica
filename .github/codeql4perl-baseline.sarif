@@ -1,0 +1,288 @@
+{
+   "$schema" : "https://json.schemastore.org/sarif-2.1.0.json",
+   "runs" : [
+      {
+         "columnKind" : "unicodeCodePoints",
+         "invocations" : [
+            {
+               "executionSuccessful" : true,
+               "toolExecutionNotifications" : []
+            }
+         ],
+         "results" : [],
+         "tool" : {
+            "driver" : {
+               "informationUri" : "https://codeql.github.com/",
+               "name" : "CodeQL4Perl",
+               "rules" : [
+                  {
+                     "defaultConfiguration" : {
+                        "level" : "error"
+                     },
+                     "fullDescription" : {
+                        "text" : "Untrusted input is evaluated as Perl code (string eval, do or require of a variable)."
+                     },
+                     "help" : {
+                        "markdown" : "**Code injection**\n\nUntrusted input is evaluated as Perl code (string eval, do or require of a variable).\n",
+                        "text" : "Code injection\n\nUntrusted input is evaluated as Perl code (string eval, do or require of a variable).\n"
+                     },
+                     "id" : "perl/code-injection",
+                     "name" : "Code injection",
+                     "properties" : {
+                        "precision" : "high",
+                        "security-severity" : "8.0",
+                        "tags" : [
+                           "security",
+                           "external/cwe/cwe-95"
+                        ]
+                     },
+                     "relationships" : [],
+                     "shortDescription" : {
+                        "text" : "Code injection"
+                     }
+                  },
+                  {
+                     "defaultConfiguration" : {
+                        "level" : "error"
+                     },
+                     "fullDescription" : {
+                        "text" : "Untrusted input reaches a shell command, letting an attacker run arbitrary commands."
+                     },
+                     "help" : {
+                        "markdown" : "**Shell command injection**\n\nUntrusted input reaches a shell command, letting an attacker run arbitrary commands.\n",
+                        "text" : "Shell command injection\n\nUntrusted input reaches a shell command, letting an attacker run arbitrary commands.\n"
+                     },
+                     "id" : "perl/command-injection",
+                     "name" : "Shell command injection",
+                     "properties" : {
+                        "precision" : "high",
+                        "security-severity" : "8.0",
+                        "tags" : [
+                           "security",
+                           "external/cwe/cwe-78"
+                        ]
+                     },
+                     "relationships" : [],
+                     "shortDescription" : {
+                        "text" : "Shell command injection"
+                     }
+                  },
+                  {
+                     "defaultConfiguration" : {
+                        "level" : "error"
+                     },
+                     "fullDescription" : {
+                        "text" : "Untrusted input is used as a printf/sprintf format string."
+                     },
+                     "help" : {
+                        "markdown" : "**Format string**\n\nUntrusted input is used as a printf/sprintf format string.\n",
+                        "text" : "Format string\n\nUntrusted input is used as a printf/sprintf format string.\n"
+                     },
+                     "id" : "perl/format-string",
+                     "name" : "Format string",
+                     "properties" : {
+                        "precision" : "medium",
+                        "security-severity" : "8.0",
+                        "tags" : [
+                           "security",
+                           "external/cwe/cwe-134"
+                        ]
+                     },
+                     "relationships" : [],
+                     "shortDescription" : {
+                        "text" : "Format string"
+                     }
+                  },
+                  {
+                     "defaultConfiguration" : {
+                        "level" : "error"
+                     },
+                     "fullDescription" : {
+                        "text" : "A password, secret, key or token is assigned a literal value."
+                     },
+                     "help" : {
+                        "markdown" : "**Hard-coded credentials**\n\nA password, secret, key or token is assigned a literal value.\n",
+                        "text" : "Hard-coded credentials\n\nA password, secret, key or token is assigned a literal value.\n"
+                     },
+                     "id" : "perl/hardcoded-credentials",
+                     "name" : "Hard coded credentials",
+                     "properties" : {
+                        "precision" : "medium",
+                        "security-severity" : "8.0",
+                        "tags" : [
+                           "security",
+                           "external/cwe/cwe-798"
+                        ]
+                     },
+                     "relationships" : [],
+                     "shortDescription" : {
+                        "text" : "Hard-coded credentials"
+                     }
+                  },
+                  {
+                     "defaultConfiguration" : {
+                        "level" : "warning"
+                     },
+                     "fullDescription" : {
+                        "text" : "A value that looks like a token, password, salt or key is generated with Perl's rand(), which is not cryptographically secure."
+                     },
+                     "help" : {
+                        "markdown" : "**Insecure randomness**\n\nA value that looks like a token, password, salt or key is generated with Perl's rand(), which is not cryptographically secure.\n",
+                        "text" : "Insecure randomness\n\nA value that looks like a token, password, salt or key is generated with Perl's rand(), which is not cryptographically secure.\n"
+                     },
+                     "id" : "perl/insecure-randomness",
+                     "name" : "Insecure randomness",
+                     "properties" : {
+                        "precision" : "high",
+                        "security-severity" : "5.5",
+                        "tags" : [
+                           "security",
+                           "external/cwe/cwe-338"
+                        ]
+                     },
+                     "relationships" : [],
+                     "shortDescription" : {
+                        "text" : "Insecure randomness"
+                     }
+                  },
+                  {
+                     "defaultConfiguration" : {
+                        "level" : "error"
+                     },
+                     "fullDescription" : {
+                        "text" : "Untrusted input controls a filesystem path, allowing access to files outside the intended directory."
+                     },
+                     "help" : {
+                        "markdown" : "**Path traversal**\n\nUntrusted input controls a filesystem path, allowing access to files outside the intended directory.\n",
+                        "text" : "Path traversal\n\nUntrusted input controls a filesystem path, allowing access to files outside the intended directory.\n"
+                     },
+                     "id" : "perl/path-traversal",
+                     "name" : "Path traversal",
+                     "properties" : {
+                        "precision" : "medium",
+                        "security-severity" : "8.0",
+                        "tags" : [
+                           "security",
+                           "external/cwe/cwe-22"
+                        ]
+                     },
+                     "relationships" : [],
+                     "shortDescription" : {
+                        "text" : "Path traversal"
+                     }
+                  },
+                  {
+                     "defaultConfiguration" : {
+                        "level" : "warning"
+                     },
+                     "fullDescription" : {
+                        "text" : "Untrusted input becomes part of a compiled regular expression, allowing pattern injection or catastrophic backtracking."
+                     },
+                     "help" : {
+                        "markdown" : "**Regular expression injection**\n\nUntrusted input becomes part of a compiled regular expression, allowing pattern injection or catastrophic backtracking.\n",
+                        "text" : "Regular expression injection\n\nUntrusted input becomes part of a compiled regular expression, allowing pattern injection or catastrophic backtracking.\n"
+                     },
+                     "id" : "perl/regex-injection",
+                     "name" : "Regular expression injection",
+                     "properties" : {
+                        "precision" : "medium",
+                        "security-severity" : "5.5",
+                        "tags" : [
+                           "security",
+                           "external/cwe/cwe-1333",
+                           "external/cwe/cwe-730"
+                        ]
+                     },
+                     "relationships" : [],
+                     "shortDescription" : {
+                        "text" : "Regular expression injection"
+                     }
+                  },
+                  {
+                     "defaultConfiguration" : {
+                        "level" : "error"
+                     },
+                     "fullDescription" : {
+                        "text" : "Untrusted input is interpolated into a SQL statement."
+                     },
+                     "help" : {
+                        "markdown" : "**SQL injection**\n\nUntrusted input is interpolated into a SQL statement.\n",
+                        "text" : "SQL injection\n\nUntrusted input is interpolated into a SQL statement.\n"
+                     },
+                     "id" : "perl/sql-injection",
+                     "name" : "SQL injection",
+                     "properties" : {
+                        "precision" : "high",
+                        "security-severity" : "8.0",
+                        "tags" : [
+                           "security",
+                           "external/cwe/cwe-89"
+                        ]
+                     },
+                     "relationships" : [],
+                     "shortDescription" : {
+                        "text" : "SQL injection"
+                     }
+                  },
+                  {
+                     "defaultConfiguration" : {
+                        "level" : "error"
+                     },
+                     "fullDescription" : {
+                        "text" : "Untrusted input is deserialized, which can instantiate arbitrary objects and run their destructors."
+                     },
+                     "help" : {
+                        "markdown" : "**Unsafe deserialization**\n\nUntrusted input is deserialized, which can instantiate arbitrary objects and run their destructors.\n",
+                        "text" : "Unsafe deserialization\n\nUntrusted input is deserialized, which can instantiate arbitrary objects and run their destructors.\n"
+                     },
+                     "id" : "perl/unsafe-deserialization",
+                     "name" : "Unsafe deserialization",
+                     "properties" : {
+                        "precision" : "high",
+                        "security-severity" : "8.0",
+                        "tags" : [
+                           "security",
+                           "external/cwe/cwe-502"
+                        ]
+                     },
+                     "relationships" : [],
+                     "shortDescription" : {
+                        "text" : "Unsafe deserialization"
+                     }
+                  },
+                  {
+                     "defaultConfiguration" : {
+                        "level" : "warning"
+                     },
+                     "fullDescription" : {
+                        "text" : "chmod() gives a file world-writable or world-readable permissions."
+                     },
+                     "help" : {
+                        "markdown" : "**World-writable file**\n\nchmod() gives a file world-writable or world-readable permissions.\n",
+                        "text" : "World-writable file\n\nchmod() gives a file world-writable or world-readable permissions.\n"
+                     },
+                     "id" : "perl/world-writable-file",
+                     "name" : "World writable file",
+                     "properties" : {
+                        "precision" : "high",
+                        "security-severity" : "5.5",
+                        "tags" : [
+                           "security",
+                           "external/cwe/cwe-732"
+                        ]
+                     },
+                     "relationships" : [],
+                     "shortDescription" : {
+                        "text" : "World-writable file"
+                     }
+                  }
+               ],
+               "semanticVersion" : "1.0.0",
+               "version" : "1.0.0"
+            }
+         }
+      }
+   ],
+   "version" : "2.1.0"
+}
+
