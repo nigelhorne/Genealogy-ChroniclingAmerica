@@ -4,320 +4,320 @@
          "OS" : "linux",
          "abstract" : "Find URLs for a given person on the Library of Congress Newspaper Records",
          "dir" : "/home/runner/work/Genealogy-ChroniclingAmerica/Genealogy-ChroniclingAmerica",
-         "finish" : 1798032308.28791,
+         "finish" : 1798032570.19142,
          "name" : "Genealogy-ChroniclingAmerica",
          "perl" : "5.40.5",
          "run" : "-e",
-         "start" : 1798032301.20957,
-         "version" : "0.08"
+         "start" : 1798032564.76738,
+         "version" : "0.09"
       },
       {
          "OS" : "linux",
          "abstract" : "Find URLs for a given person on the Library of Congress Newspaper Records",
          "dir" : "/home/runner/work/Genealogy-ChroniclingAmerica/Genealogy-ChroniclingAmerica",
-         "finish" : 1798032301.34348,
+         "finish" : 1798032564.87104,
          "name" : "Genealogy-ChroniclingAmerica",
          "perl" : "5.40.5",
          "run" : "-e",
-         "start" : 1798032301.34329,
-         "version" : "0.08"
+         "start" : 1798032564.87096,
+         "version" : "0.09"
       },
       {
          "OS" : "linux",
          "abstract" : "Find URLs for a given person on the Library of Congress Newspaper Records",
          "dir" : "/home/runner/work/Genealogy-ChroniclingAmerica/Genealogy-ChroniclingAmerica",
-         "finish" : 1798032301.73052,
+         "finish" : 1798032565.18053,
          "name" : "Genealogy-ChroniclingAmerica",
          "perl" : "5.40.5",
          "run" : "t/00-load.t",
-         "start" : 1798032301.72888,
-         "version" : "0.08"
+         "start" : 1798032565.1794,
+         "version" : "0.09"
       },
       {
          "OS" : "linux",
          "abstract" : "Find URLs for a given person on the Library of Congress Newspaper Records",
          "dir" : "/home/runner/work/Genealogy-ChroniclingAmerica/Genealogy-ChroniclingAmerica",
-         "finish" : 1798032302.20697,
+         "finish" : 1798032565.54498,
          "name" : "Genealogy-ChroniclingAmerica",
          "perl" : "5.40.5",
          "run" : "t/10-new.t",
-         "start" : 1798032302.20576,
-         "version" : "0.08"
+         "start" : 1798032565.54414,
+         "version" : "0.09"
       },
       {
          "OS" : "linux",
          "abstract" : "Find URLs for a given person on the Library of Congress Newspaper Records",
          "dir" : "/home/runner/work/Genealogy-ChroniclingAmerica/Genealogy-ChroniclingAmerica",
-         "finish" : 1798032302.5524,
+         "finish" : 1798032565.80665,
          "name" : "Genealogy-ChroniclingAmerica",
          "perl" : "5.40.5",
          "run" : "t/30-basics.t",
-         "start" : 1798032302.55206,
-         "version" : "0.08"
+         "start" : 1798032565.80648,
+         "version" : "0.09"
       },
       {
          "OS" : "linux",
          "abstract" : "Find URLs for a given person on the Library of Congress Newspaper Records",
          "dir" : "/home/runner/work/Genealogy-ChroniclingAmerica/Genealogy-ChroniclingAmerica",
-         "finish" : 1798032302.78646,
+         "finish" : 1798032565.98396,
          "name" : "Genealogy-ChroniclingAmerica",
          "perl" : "5.40.5",
          "run" : "t/carp.t",
-         "start" : 1798032302.7861,
-         "version" : "0.08"
+         "start" : 1798032565.98379,
+         "version" : "0.09"
       },
       {
          "OS" : "linux",
          "abstract" : "Find URLs for a given person on the Library of Congress Newspaper Records",
          "dir" : "/home/runner/work/Genealogy-ChroniclingAmerica/Genealogy-ChroniclingAmerica",
-         "finish" : 1798032303.03811,
+         "finish" : 1798032566.17565,
          "name" : "Genealogy-ChroniclingAmerica",
          "perl" : "5.40.5",
          "run" : "t/chronicling.t",
-         "start" : 1798032303.03779,
-         "version" : "0.08"
+         "start" : 1798032566.17548,
+         "version" : "0.09"
       },
       {
          "OS" : "linux",
          "abstract" : "Find URLs for a given person on the Library of Congress Newspaper Records",
          "dir" : "/home/runner/work/Genealogy-ChroniclingAmerica/Genealogy-ChroniclingAmerica",
-         "finish" : 1798032303.26162,
+         "finish" : 1798032566.34724,
          "name" : "Genealogy-ChroniclingAmerica",
          "perl" : "5.40.5",
          "run" : "t/comment-spelling.t",
-         "start" : 1798032303.26129,
-         "version" : "0.08"
+         "start" : 1798032566.34706,
+         "version" : "0.09"
       },
       {
          "OS" : "linux",
          "abstract" : "Find URLs for a given person on the Library of Congress Newspaper Records",
          "dir" : "/home/runner/work/Genealogy-ChroniclingAmerica/Genealogy-ChroniclingAmerica",
-         "finish" : 1798032303.47573,
+         "finish" : 1798032566.50948,
          "name" : "Genealogy-ChroniclingAmerica",
          "perl" : "5.40.5",
          "run" : "t/dist.t",
-         "start" : 1798032303.47539,
-         "version" : "0.08"
+         "start" : 1798032566.50932,
+         "version" : "0.09"
       },
       {
          "OS" : "linux",
          "abstract" : "Find URLs for a given person on the Library of Congress Newspaper Records",
          "dir" : "/home/runner/work/Genealogy-ChroniclingAmerica/Genealogy-ChroniclingAmerica",
-         "finish" : 1798032303.68752,
+         "finish" : 1798032566.67009,
          "name" : "Genealogy-ChroniclingAmerica",
          "perl" : "5.40.5",
          "run" : "t/eof.t",
-         "start" : 1798032303.6872,
-         "version" : "0.08"
+         "start" : 1798032566.66992,
+         "version" : "0.09"
       },
       {
          "OS" : "linux",
          "abstract" : "Find URLs for a given person on the Library of Congress Newspaper Records",
          "dir" : "/home/runner/work/Genealogy-ChroniclingAmerica/Genealogy-ChroniclingAmerica",
-         "finish" : 1798032303.9026,
+         "finish" : 1798032566.83342,
          "name" : "Genealogy-ChroniclingAmerica",
          "perl" : "5.40.5",
          "run" : "t/eol.t",
-         "start" : 1798032303.90229,
-         "version" : "0.08"
+         "start" : 1798032566.83325,
+         "version" : "0.09"
       },
       {
          "OS" : "linux",
          "abstract" : "Find URLs for a given person on the Library of Congress Newspaper Records",
          "dir" : "/home/runner/work/Genealogy-ChroniclingAmerica/Genealogy-ChroniclingAmerica",
-         "finish" : 1798032304.11267,
+         "finish" : 1798032566.99612,
          "name" : "Genealogy-ChroniclingAmerica",
          "perl" : "5.40.5",
          "run" : "t/kwalitee.t",
-         "start" : 1798032304.11233,
-         "version" : "0.08"
+         "start" : 1798032566.99595,
+         "version" : "0.09"
       },
       {
          "OS" : "linux",
          "abstract" : "Find URLs for a given person on the Library of Congress Newspaper Records",
          "dir" : "/home/runner/work/Genealogy-ChroniclingAmerica/Genealogy-ChroniclingAmerica",
-         "finish" : 1798032304.39124,
+         "finish" : 1798032567.20472,
          "name" : "Genealogy-ChroniclingAmerica",
          "perl" : "5.40.5",
          "run" : "t/limiting.t",
-         "start" : 1798032304.3909,
-         "version" : "0.08"
+         "start" : 1798032567.20455,
+         "version" : "0.09"
       },
       {
          "OS" : "linux",
          "abstract" : "Find URLs for a given person on the Library of Congress Newspaper Records",
          "dir" : "/home/runner/work/Genealogy-ChroniclingAmerica/Genealogy-ChroniclingAmerica",
-         "finish" : 1798032304.61806,
+         "finish" : 1798032567.379,
          "name" : "Genealogy-ChroniclingAmerica",
          "perl" : "5.40.5",
          "run" : "t/manifest.t",
-         "start" : 1798032304.6177,
-         "version" : "0.08"
+         "start" : 1798032567.37883,
+         "version" : "0.09"
       },
       {
          "OS" : "linux",
          "abstract" : "Find URLs for a given person on the Library of Congress Newspaper Records",
          "dir" : "/home/runner/work/Genealogy-ChroniclingAmerica/Genealogy-ChroniclingAmerica",
-         "finish" : 1798032305.15956,
+         "finish" : 1798032567.80475,
          "name" : "Genealogy-ChroniclingAmerica",
          "perl" : "5.40.5",
          "run" : "t/mocked.t",
-         "start" : 1798032305.01644,
-         "version" : "0.08"
+         "start" : 1798032567.68477,
+         "version" : "0.09"
       },
       {
          "OS" : "linux",
          "abstract" : "Find URLs for a given person on the Library of Congress Newspaper Records",
          "dir" : "/home/runner/work/Genealogy-ChroniclingAmerica/Genealogy-ChroniclingAmerica",
-         "finish" : 1798032305.47963,
+         "finish" : 1798032568.04653,
          "name" : "Genealogy-ChroniclingAmerica",
          "perl" : "5.40.5",
          "run" : "t/modules-used.t",
-         "start" : 1798032305.4793,
-         "version" : "0.08"
+         "start" : 1798032568.04635,
+         "version" : "0.09"
       },
       {
          "OS" : "linux",
          "abstract" : "Find URLs for a given person on the Library of Congress Newspaper Records",
          "dir" : "/home/runner/work/Genealogy-ChroniclingAmerica/Genealogy-ChroniclingAmerica",
-         "finish" : 1798032305.69211,
+         "finish" : 1798032568.20874,
          "name" : "Genealogy-ChroniclingAmerica",
          "perl" : "5.40.5",
          "run" : "t/no404s.t",
-         "start" : 1798032305.69175,
-         "version" : "0.08"
+         "start" : 1798032568.20859,
+         "version" : "0.09"
       },
       {
          "OS" : "linux",
          "abstract" : "Find URLs for a given person on the Library of Congress Newspaper Records",
          "dir" : "/home/runner/work/Genealogy-ChroniclingAmerica/Genealogy-ChroniclingAmerica",
-         "finish" : 1798032305.90423,
+         "finish" : 1798032568.36891,
          "name" : "Genealogy-ChroniclingAmerica",
          "perl" : "5.40.5",
          "run" : "t/noopentickets.t",
-         "start" : 1798032305.9039,
-         "version" : "0.08"
+         "start" : 1798032568.36874,
+         "version" : "0.09"
       },
       {
          "OS" : "linux",
          "abstract" : "Find URLs for a given person on the Library of Congress Newspaper Records",
          "dir" : "/home/runner/work/Genealogy-ChroniclingAmerica/Genealogy-ChroniclingAmerica",
-         "finish" : 1798032306.11519,
+         "finish" : 1798032568.52924,
          "name" : "Genealogy-ChroniclingAmerica",
          "perl" : "5.40.5",
          "run" : "t/pod-cm.t",
-         "start" : 1798032306.11489,
-         "version" : "0.08"
+         "start" : 1798032568.52907,
+         "version" : "0.09"
       },
       {
          "OS" : "linux",
          "abstract" : "Find URLs for a given person on the Library of Congress Newspaper Records",
          "dir" : "/home/runner/work/Genealogy-ChroniclingAmerica/Genealogy-ChroniclingAmerica",
-         "finish" : 1798032306.32506,
+         "finish" : 1798032568.69188,
          "name" : "Genealogy-ChroniclingAmerica",
          "perl" : "5.40.5",
          "run" : "t/pod-coverage.t",
-         "start" : 1798032306.32471,
-         "version" : "0.08"
+         "start" : 1798032568.69171,
+         "version" : "0.09"
       },
       {
          "OS" : "linux",
          "abstract" : "Find URLs for a given person on the Library of Congress Newspaper Records",
          "dir" : "/home/runner/work/Genealogy-ChroniclingAmerica/Genealogy-ChroniclingAmerica",
-         "finish" : 1798032306.53583,
+         "finish" : 1798032568.85437,
          "name" : "Genealogy-ChroniclingAmerica",
          "perl" : "5.40.5",
          "run" : "t/pod-links.t",
-         "start" : 1798032306.53551,
-         "version" : "0.08"
+         "start" : 1798032568.85419,
+         "version" : "0.09"
       },
       {
          "OS" : "linux",
          "abstract" : "Find URLs for a given person on the Library of Congress Newspaper Records",
          "dir" : "/home/runner/work/Genealogy-ChroniclingAmerica/Genealogy-ChroniclingAmerica",
-         "finish" : 1798032306.74596,
+         "finish" : 1798032569.01452,
          "name" : "Genealogy-ChroniclingAmerica",
          "perl" : "5.40.5",
          "run" : "t/pod-snippets.t",
-         "start" : 1798032306.74562,
-         "version" : "0.08"
+         "start" : 1798032569.01436,
+         "version" : "0.09"
       },
       {
          "OS" : "linux",
          "abstract" : "Find URLs for a given person on the Library of Congress Newspaper Records",
          "dir" : "/home/runner/work/Genealogy-ChroniclingAmerica/Genealogy-ChroniclingAmerica",
-         "finish" : 1798032306.95576,
+         "finish" : 1798032569.17794,
          "name" : "Genealogy-ChroniclingAmerica",
          "perl" : "5.40.5",
          "run" : "t/pod-spelling.t",
-         "start" : 1798032306.95544,
-         "version" : "0.08"
+         "start" : 1798032569.17777,
+         "version" : "0.09"
       },
       {
          "OS" : "linux",
          "abstract" : "Find URLs for a given person on the Library of Congress Newspaper Records",
          "dir" : "/home/runner/work/Genealogy-ChroniclingAmerica/Genealogy-ChroniclingAmerica",
-         "finish" : 1798032307.16638,
+         "finish" : 1798032569.34154,
          "name" : "Genealogy-ChroniclingAmerica",
          "perl" : "5.40.5",
          "run" : "t/pod-synopsis.t",
-         "start" : 1798032307.16606,
-         "version" : "0.08"
+         "start" : 1798032569.34137,
+         "version" : "0.09"
       },
       {
          "OS" : "linux",
          "abstract" : "Find URLs for a given person on the Library of Congress Newspaper Records",
          "dir" : "/home/runner/work/Genealogy-ChroniclingAmerica/Genealogy-ChroniclingAmerica",
-         "finish" : 1798032307.378,
+         "finish" : 1798032569.50315,
          "name" : "Genealogy-ChroniclingAmerica",
          "perl" : "5.40.5",
          "run" : "t/pod.t",
-         "start" : 1798032307.37767,
-         "version" : "0.08"
+         "start" : 1798032569.50299,
+         "version" : "0.09"
       },
       {
          "OS" : "linux",
          "abstract" : "Find URLs for a given person on the Library of Congress Newspaper Records",
          "dir" : "/home/runner/work/Genealogy-ChroniclingAmerica/Genealogy-ChroniclingAmerica",
-         "finish" : 1798032307.61041,
+         "finish" : 1798032569.68048,
          "name" : "Genealogy-ChroniclingAmerica",
          "perl" : "5.40.5",
          "run" : "t/port.t",
-         "start" : 1798032307.61007,
-         "version" : "0.08"
+         "start" : 1798032569.68031,
+         "version" : "0.09"
       },
       {
          "OS" : "linux",
          "abstract" : "Find URLs for a given person on the Library of Congress Newspaper Records",
          "dir" : "/home/runner/work/Genealogy-ChroniclingAmerica/Genealogy-ChroniclingAmerica",
-         "finish" : 1798032307.82791,
+         "finish" : 1798032569.84348,
          "name" : "Genealogy-ChroniclingAmerica",
          "perl" : "5.40.5",
          "run" : "t/strict.t",
-         "start" : 1798032307.82759,
-         "version" : "0.08"
+         "start" : 1798032569.84332,
+         "version" : "0.09"
       },
       {
          "OS" : "linux",
          "abstract" : "Find URLs for a given person on the Library of Congress Newspaper Records",
          "dir" : "/home/runner/work/Genealogy-ChroniclingAmerica/Genealogy-ChroniclingAmerica",
-         "finish" : 1798032308.03862,
+         "finish" : 1798032570.00352,
          "name" : "Genealogy-ChroniclingAmerica",
          "perl" : "5.40.5",
          "run" : "t/unused.t",
-         "start" : 1798032308.03832,
-         "version" : "0.08"
+         "start" : 1798032570.00334,
+         "version" : "0.09"
       },
       {
          "OS" : "linux",
          "abstract" : "Find URLs for a given person on the Library of Congress Newspaper Records",
          "dir" : "/home/runner/work/Genealogy-ChroniclingAmerica/Genealogy-ChroniclingAmerica",
-         "finish" : 1798032308.249,
+         "finish" : 1798032570.16501,
          "name" : "Genealogy-ChroniclingAmerica",
          "perl" : "5.40.5",
          "run" : "t/vars.t",
-         "start" : 1798032308.24868,
-         "version" : "0.08"
+         "start" : 1798032570.16484,
+         "version" : "0.09"
       }
    ],
    "summary" : {
@@ -338,9 +338,9 @@
          },
          "statement" : {
             "covered" : 160,
-            "error" : 49,
-            "percentage" : 76.555023923445,
-            "total" : 209
+            "error" : 50,
+            "percentage" : 76.1904761904762,
+            "total" : 210
          },
          "subroutine" : {
             "covered" : 16,
@@ -349,9 +349,9 @@
          },
          "total" : {
             "covered" : 242,
-            "error" : 127,
-            "percentage" : 65.5826558265583,
-            "total" : 369,
+            "error" : 128,
+            "percentage" : 65.4054054054054,
+            "total" : 370,
             "uncoverable" : 0
          }
       },
@@ -372,9 +372,9 @@
          },
          "statement" : {
             "covered" : 160,
-            "error" : 49,
-            "percentage" : 76.555023923445,
-            "total" : 209
+            "error" : 50,
+            "percentage" : 76.1904761904762,
+            "total" : 210
          },
          "subroutine" : {
             "covered" : 16,
@@ -383,9 +383,9 @@
          },
          "total" : {
             "covered" : 242,
-            "error" : 127,
-            "percentage" : 65.5826558265583,
-            "total" : 369,
+            "error" : 128,
+            "percentage" : 65.4054054054054,
+            "total" : 370,
             "uncoverable" : 0
          }
       }
