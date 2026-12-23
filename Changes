@@ -1,6 +1,6 @@
 Revision history for Genealogy-ChroniclingAmerica
 
-0.09
+0.09	Wed Dec 23 10:59:30 AM EST 2026
 	[ Bug fixes ]
 	- min_interval now applies between all requests, including between pages
 		of search results and between objects
@@ -16,6 +16,7 @@ Revision history for Genealogy-ChroniclingAmerica
 		so that caching user agents can reuse results
 	- Add fo=json correctly to item URLs without a query string
 	- Require Return::Set 0.02, as the code already did
+
 	[ Documentation ]
 	- Advice on choosing the timeout of a user agent
 	- Return after croaking about a missing firstname in new(), to avoid
