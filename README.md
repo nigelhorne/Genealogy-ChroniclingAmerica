@@ -4,7 +4,7 @@ Genealogy::ChroniclingAmerica - Find URLs for a given person on the Library of C
 
 ## Version
 
-Version 0.08
+Version 0.09
 
 ## Synopsis
 

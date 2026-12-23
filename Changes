@@ -1,5 +1,10 @@
 Revision history for Genealogy-ChroniclingAmerica
 
+0.09
+	[ Bug fixes ]
+	- Return after croaking about a missing firstname in new(), to avoid
+		"uninitialized value" warnings when croak is mocked, e.g. by Test::Carp
+
 0.08	Thu Nov 12 20:33:11 EST 2026
 	[ Bug fixes ]
 	- Catch JSON decoding errors

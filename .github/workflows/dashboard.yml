@@ -3,8 +3,7 @@
 #   for any CPAN module.  Just copy to .github/workflows/dashboard.yml to your repo
 name: Test Dashboard
 
-permissions:
-  contents: write # needed to push to gh-pages
+permissions: {}
 
 on:
   push:
@@ -24,6 +23,8 @@ jobs:
   test:
     runs-on: ubuntu-latest
     if: ${{ github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success' }}
+    permissions:
+      contents: write # needed to push to gh-pages
     strategy:
       matrix:
         perl: ["5.40"]
@@ -67,6 +68,7 @@ jobs:
         run: |
           cpanm --skip-satisfied --notest --installdeps --verbose .
           cpanm -iqn --skip-satisfied \
+              Test::Returns \
               Test::Most \
               Test::Mockingbird \
               'Devel::Cover@1.51' \
@@ -109,7 +111,7 @@ jobs:
             perl Makefile.PL && make install
           else
             echo "Install ATG"
-            cpanm -iqn App::Test::Generator@0.48
+            cpanm -iqn App::Test::Generator@0.57
           fi
 
       - name: Generate dashboard

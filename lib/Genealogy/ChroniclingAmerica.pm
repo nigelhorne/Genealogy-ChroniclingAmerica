@@ -28,11 +28,11 @@ Genealogy::ChroniclingAmerica - Find URLs for a given person on the Library of C
 
 =head1 VERSION
 
-Version 0.08
+Version 0.09
 
 =cut
 
-our $VERSION = '0.08';
+our $VERSION = '0.09';
 
 =head1 SYNOPSIS
 
@@ -176,6 +176,7 @@ sub new {
 
 	unless($params->{'firstname'}) {
 		Carp::croak('Firstname is not optional');
+		return;
 	}
 
 	# Fail when the input is just a set of numbers
