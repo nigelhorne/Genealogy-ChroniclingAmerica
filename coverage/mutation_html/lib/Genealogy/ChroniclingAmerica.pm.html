@@ -892,7 +892,7 @@ is( func(VALUE_AT_BOUNDARY), EXPECTED, &#39;Test boundary behaviour&#39; );
 </span><span class="">  407: 		# loc.gov now serves the text from a separate service
 </span><span class="">  408: 		$full_text = $self-&gt;_fetch_full_text($data);
 </span><span class="killed tooltip" data-tooltip="Mutations here were killed. Tests are effectively covering this logic.">  409: 	}
-</span><p> <b> Mutants (Total: 1, Killed: 1, Survived: 0)</b><p><span class="survived-2 tooltip" data-tooltip="Boolean logic mutation survived. Add tests covering both true and false paths. Return value mutation survived. Add tests asserting exact return values."><span class="lcsaj-tip"><span class="lcsaj-dot">●</span><span class="lcsaj-tip-text">410 → 410 → 414</span></span>  410: 	if(!defined($full_text)) {
+</span><p> <b> Mutants (Total: 1, Killed: 1, Survived: 0)</b><p><span class="survived-2 tooltip" data-tooltip="Return value mutation survived. Add tests asserting exact return values. Boolean logic mutation survived. Add tests covering both true and false paths."><span class="lcsaj-tip"><span class="lcsaj-dot">●</span><span class="lcsaj-tip-text">410 → 410 → 414</span></span>  410: 	if(!defined($full_text)) {
 </span>
 					<details class="mutant-details">
 					<summary>Mutants (Total: 2, Killed: 0, Survived: 2)</summary>
@@ -973,7 +973,7 @@ is( func(INPUT), EXPECTED, &#39;Verify correct return value&#39; );
 </span><span class="">  440: 	return unless($url);
 </span><span class="">  441: 
 </span><span class="">  442: 	my $now = time();
-</span><span class="survived-3 tooltip" data-tooltip="Boundary mutation survived. Add tests around edge values (e.g. min, max, off-by-one). Mutation survived. Add targeted tests to validate this branch.">  443: 	my $elapsed = $now - $self-&gt;{&#39;last_request&#39;};
+</span><span class="survived-3 tooltip" data-tooltip="Mutation survived. Add targeted tests to validate this branch. Boundary mutation survived. Add tests around edge values (e.g. min, max, off-by-one).">  443: 	my $elapsed = $now - $self-&gt;{&#39;last_request&#39;};
 </span>
 					<details class="mutant-details">
 					<summary>Mutants (Total: 4, Killed: 0, Survived: 4)</summary>
@@ -1183,7 +1183,7 @@ is( func(INPUT), EXPECTED, &#39;Verify correct return value&#39; );
 </span><span class="">  563: 
 </span><span class="">  564: =item * L&lt;Configure an Object at Runtime|Object::Configure&gt;
 </span><span class="">  565: 
-</span><span class="">  566: =item * L&lt;Test Dashboard|https://nigelhorne.github.io/Genalogy-ChroniclingAmerica/coverage/&gt;
+</span><span class="">  566: =item * L&lt;Test Dashboard|https://nigelhorne.github.io/Genealogy-ChroniclingAmerica/coverage/&gt;
 </span><span class="">  567: 
 </span><span class="">  568: =item * L&lt;https://github.com/nigelhorne/gedcom&gt;
 </span><span class="">  569: 
